@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whiteboard CV | Resume Companion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <script defer src="chat.js"></script>
+</head>
+<body>
+    <header class="nav-shell">
+        <div class="logo">Whiteboard CV</div>
+        <nav>
+            <a href="index.html#overview">Overview</a>
+            <a href="index.html#builder">Builder</a>
+            <a href="chat.html" class="active">Companion</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Open navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main class="chat-hub">
+        <section class="chat-panel">
+            <div class="chat-header">
+                <div>
+                    <p class="eyebrow">Resume Companion</p>
+                    <h1>Human tone, resume-focused know-how.</h1>
+                    <p class="lede">Use this space for relaxed conversation or concrete resume help. The assistant follows your lead—no forced topics, only guidance when you request it.</p>
+                </div>
+            </div>
+            <div id="chatStream" class="chat-stream"></div>
+            <form id="chatForm" class="chat-form">
+                <input id="chatInput" placeholder="Ask about bullet points, formatting, or anything else on your mind..." autocomplete="off" />
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

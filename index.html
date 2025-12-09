@@ -1,0 +1,178 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whiteboard CV Studio | Professional Resume Builder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header class="nav-shell">
+        <div class="logo">Whiteboard CV</div>
+        <nav>
+            <a href="#overview" class="active">Overview</a>
+            <a href="#builder">Builder</a>
+            <a href="chat.html">Companion</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Open navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main>
+        <section id="overview" class="profile-hero">
+            <div class="intro-card">
+                <p class="eyebrow">Professional Resume Studio</p>
+                <h1>Craft a polished resume with editorial clarity.</h1>
+                <p class="lede">Whiteboard CV keeps the interface calm, the colors bright yet subtle, and the final PDF aligned with the business-ready template you provided.</p>
+                <div class="chip-row">
+                    <span class="chip">ATS aligned</span>
+                    <span class="chip">Two-column layout</span>
+                    <span class="chip">Instant preview</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="builder" class="builder-grid">
+            <section class="form-card">
+                <h2>Resume Details</h2>
+                <form id="resumeForm" class="resume-form">
+                <div class="field-grid">
+                    <label>
+                        Full Name
+                        <input type="text" name="fullName" placeholder="Aria Quantum">
+                    </label>
+                    <label>
+                        Role Title
+                        <input type="text" name="headline" placeholder="Senior AI Engineer">
+                    </label>
+                </div>
+                <div class="field-grid">
+                    <label>
+                        Email
+                        <input type="email" name="email" placeholder="aria@neonforge.ai">
+                    </label>
+                    <label>
+                        Phone
+                        <input type="text" name="phone" placeholder="+1 555 0101">
+                    </label>
+                </div>
+                    <label>
+                        Location / Portfolio
+                        <input type="text" name="location" placeholder="New York, NY · ryanpeterson.com">
+                    </label>
+                <label>
+                    Professional Summary
+                    <textarea name="summary" rows="4" placeholder="Signal your mission statement, AI specialties, and business impact..."></textarea>
+                </label>
+                <label>
+                    Core Skills (comma or newline separated)
+                    <textarea name="skills" rows="3" placeholder="Transformer architectures, RAG systems, LLM evaluation..."></textarea>
+                </label>
+
+                <div class="experience-stack">
+                    <h3>Experience</h3>
+                    <p class="hint">Enter up to three roles. Use bullets to highlight impact.</p>
+                    <div class="exp-grid">
+                        <label>
+                            Role
+                            <input type="text" name="role0" placeholder="Lead AI Systems Engineer">
+                        </label>
+                        <label>
+                            Company
+                            <input type="text" name="company0" placeholder="Wayne Applied Research">
+                        </label>
+                        <label>
+                            Period
+                            <input type="text" name="period0" placeholder="2022 - Present">
+                        </label>
+                    </div>
+                    <label>
+                        Role Summary
+                        <textarea name="summary0" rows="2" placeholder="Architected multi-modal inference stack..."></textarea>
+                    </label>
+                    <label>
+                        Highlights (newline separated)
+                        <textarea name="bullets0" rows="3" placeholder="- Scaled edge inference to 50M req/day
+- Cut latency by 38 percent via distillation"></textarea>
+                    </label>
+
+                    <details>
+                        <summary>Add second role</summary>
+                        <div class="exp-grid">
+                            <label>Role <input type="text" name="role1"></label>
+                            <label>Company <input type="text" name="company1"></label>
+                            <label>Period <input type="text" name="period1"></label>
+                        </div>
+                        <label>Role Summary<textarea name="summary1" rows="2"></textarea></label>
+                        <label>Highlights<textarea name="bullets1" rows="3"></textarea></label>
+                    </details>
+
+                    <details>
+                        <summary>Add third role</summary>
+                        <div class="exp-grid">
+                            <label>Role <input type="text" name="role2"></label>
+                            <label>Company <input type="text" name="company2"></label>
+                            <label>Period <input type="text" name="period2"></label>
+                        </div>
+                        <label>Role Summary<textarea name="summary2" rows="2"></textarea></label>
+                        <label>Highlights<textarea name="bullets2" rows="3"></textarea></label>
+                    </details>
+                </div>
+
+                    <label>
+                        Education (one per line)
+                        <textarea name="education" rows="3" placeholder="New York University — B.S. Economics, 2012"></textarea>
+                    </label>
+                    <label>
+                        Certifications (one per line)
+                        <textarea name="certifications" rows="2" placeholder="Google AdWords Search Advanced, 2011"></textarea>
+                    </label>
+                    <label>
+                        Languages (one per line)
+                        <textarea name="languages" rows="2" placeholder="English — Native"></textarea>
+                    </label>
+                    <label>
+                        Projects / Publications
+                        <textarea name="projects" rows="3" placeholder="Market pulse dashboard — interactive insight hub for CXOs"></textarea>
+                    </label>
+            </form>
+        </section>
+
+            <section class="preview-card">
+                <header>
+                    <h2>Resume Preview</h2>
+                    <button id="downloadBtn" class="ghost-btn">Download PDF</button>
+                </header>
+                <article id="resumePreview" class="resume-paper">
+                    <!-- Populated by script.js -->
+                </article>
+            </section>
+        </section>
+    </main>
+
+    <section class="info-band">
+        <div>
+            <h3>About Whiteboard CV</h3>
+            <p>We focus on professional templates inspired by real recruiter feedback—clean grids, consistent spacing, and typography that prints beautifully.</p>
+        </div>
+        <div>
+            <h3>Page Two Chat Companion</h3>
+            <p>Need a sounding board? Visit the companion page for conversational guidance that stays on topic when you want and follows your lead when you don't.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <small>(c) 2025 Whiteboard CV. All rights reserved.</small>
+        <div class="footer-links">
+            <a href="#overview">Overview</a>
+            <a href="#builder">Builder</a>
+            <a href="chat.html">Companion</a>
+        </div>
+    </footer>
+</body>
+</html>
